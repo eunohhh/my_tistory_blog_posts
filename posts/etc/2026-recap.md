@@ -213,153 +213,141 @@
 </tbody>
 </table>
 <h3 data-ke-size="size23"><br />가을&middot;겨울 (10~12월) - 운영~</h3>
-<table data-ke-align="alignLeft">
+<table style="height: 624px;" data-ke-align="alignLeft">
 <thead>
-<tr>
-<th style="width: 86px;">날짜</th>
-<th style="width: 171px;">무엇</th>
-<th style="width: 498px;">내용</th>
-<th style="width: 96px;">관련 글</th>
+<tr style="height: 20px;">
+<th style="width: 86px; height: 20px;">날짜</th>
+<th style="width: 171px; height: 20px;">무엇</th>
+<th style="width: 498px; height: 20px;">내용</th>
+<th style="width: 96px; height: 20px;">관련 글</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td style="width: 86px;">10-03</td>
-<td style="width: 171px;">수학 재학습</td>
-<td style="width: 498px;">로드맵을 썼다. 공부를 다시 시작했다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">10-03</td>
+<td style="width: 171px; height: 19px;">수학 재학습</td>
+<td style="width: 498px; height: 19px;">로드맵을 썼다. 공부를 다시 시작했다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">10월</td>
-<td style="width: 171px;">기억 훅</td>
-<td style="width: 498px;">세션 시작 때 기억을 밀어 넣는 훅을 만들었다. 기억을 꺼내 쓰게 만드는 장치를 건 첫 걸음이다</td>
-<td style="width: 96px;"><a href="https://ifelseif.tistory.com/364" target="_blank" rel="noopener">참조</a></td>
+<tr style="height: 38px;">
+<td style="width: 86px; height: 38px;">10월</td>
+<td style="width: 171px; height: 38px;">기억 훅</td>
+<td style="width: 498px; height: 38px;">세션 시작 때 기억을 밀어 넣는 훅을 만들었다. 기억을 꺼내 쓰게 만드는 장치를 건 첫 걸음이다</td>
+<td style="width: 96px; height: 38px;"><a href="https://ifelseif.tistory.com/364" target="_blank" rel="noopener">참조</a></td>
 </tr>
-<tr>
-<td style="width: 86px;">10-20</td>
-<td style="width: 171px;">allrecords 안드로이드</td>
-<td style="width: 498px;">1.5.0을 Google Play 내부 테스트 트랙에 올렸다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">10-20</td>
+<td style="width: 171px; height: 19px;">allrecords 안드로이드</td>
+<td style="width: 498px; height: 19px;">1.5.0을 Google Play 내부 테스트 트랙에 올렸다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">10-20</td>
-<td style="width: 171px;">vault-automation 레포</td>
-<td style="width: 498px;">맥미니 잡 스크립트를 레포 하나로 모았다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">10-20</td>
+<td style="width: 171px; height: 19px;">vault-automation 레포</td>
+<td style="width: 498px; height: 19px;">맥미니 잡 스크립트를 레포 하나로 모았다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">10-25</td>
-<td style="width: 171px;">nanogpt</td>
-<td style="width: 498px;">레포를 만들었다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">10-25</td>
+<td style="width: 171px; height: 19px;">nanogpt</td>
+<td style="width: 498px; height: 19px;">레포를 만들었다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">10월</td>
-<td style="width: 171px;">gpuwebproject &middot; vgpu</td>
-<td style="width: 498px;">gpuwebproject를 Next 16 툴체인으로 갈아엎었고 vgpu로 블랙홀 네 번째 판을 냈다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 38px;">
+<td style="width: 86px; height: 38px;">10월</td>
+<td style="width: 171px; height: 38px;">gpuwebproject &middot; vgpu</td>
+<td style="width: 498px; height: 38px;">gpuwebproject를 Next 16 툴체인으로 갈아엎었고 vgpu로 블랙홀 네 번째 판을 냈다</td>
+<td style="width: 96px; height: 38px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">10월 말</td>
-<td style="width: 171px;">발표</td>
-<td style="width: 498px;">회사 월간미팅에서 15분 발표를 했다</td>
-<td style="width: 96px;"><a href="https://ifelseif.tistory.com/368" target="_blank" rel="noopener">참조</a></td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">10월 말</td>
+<td style="width: 171px; height: 19px;">발표</td>
+<td style="width: 498px; height: 19px;">회사 월간미팅에서 15분 발표를 했다</td>
+<td style="width: 96px; height: 19px;"><a href="https://ifelseif.tistory.com/368" target="_blank" rel="noopener">참조</a></td>
 </tr>
-<tr>
-<td style="width: 86px;">11-01</td>
-<td style="width: 171px;">doltop 방향</td>
-<td style="width: 498px;">WebGPURenderer 전환으로 정했다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">11-01</td>
+<td style="width: 171px; height: 19px;">doltop 방향</td>
+<td style="width: 498px; height: 19px;">WebGPURenderer 전환으로 정했다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">11-07</td>
-<td style="width: 171px;">친가 테스트</td>
-<td style="width: 498px;">계획대로 친가 가족 안드로이드에서 실제 테스트를 했다. 기능은 대부분 돌았지만 iOS와 안드로이드의 미세한 차이를 고려하지 못해 가족들의 경험은 좋지 않았다. 아내와 나는 계속 잘 쓰고 있다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 57px;">
+<td style="width: 86px; height: 57px;">11-07</td>
+<td style="width: 171px; height: 57px;">친가 테스트</td>
+<td style="width: 498px; height: 57px;">계획대로 친가 가족 안드로이드에서 실제 테스트를 했다. 기능은 대부분 돌았지만 iOS와 안드로이드의 미세한 차이를 고려하지 못해 가족들의 경험은 좋지 않았다. 아내와 나는 계속 잘 쓰고 있다</td>
+<td style="width: 96px; height: 57px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">11월</td>
-<td style="width: 171px;">기억과 티켓 분리</td>
-<td style="width: 498px;">할 일을 기억에서 떼어 티켓으로 옮겼다</td>
-<td style="width: 96px;"><a href="https://ifelseif.tistory.com/369" target="_blank" rel="noopener">참조</a></td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">11월</td>
+<td style="width: 171px; height: 19px;">기억과 티켓 분리</td>
+<td style="width: 498px; height: 19px;">할 일을 기억에서 떼어 티켓으로 옮겼다</td>
+<td style="width: 96px; height: 19px;"><a href="https://ifelseif.tistory.com/369" target="_blank" rel="noopener">참조</a></td>
 </tr>
-<tr>
-<td style="width: 86px;">11-19</td>
-<td style="width: 171px;">집 맥미니 세팅</td>
-<td style="width: 498px;">관리 레포 작업 기기로 세팅했다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">11-19</td>
+<td style="width: 171px; height: 19px;">집 맥미니 세팅</td>
+<td style="width: 498px; height: 19px;">관리 레포 작업 기기로 세팅했다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">11-21</td>
-<td style="width: 171px;">아내 전용 Hermes(무냥)</td>
-<td style="width: 498px;">Hermes가 사람 쪽으로 넓어졌다</td>
-<td style="width: 96px;"><a href="https://ifelseif.tistory.com/370" target="_blank" rel="noopener">참조</a></td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">11-21</td>
+<td style="width: 171px; height: 19px;">아내 전용 Hermes(무냥)</td>
+<td style="width: 498px; height: 19px;">Hermes가 사람 쪽으로 넓어졌다</td>
+<td style="width: 96px; height: 19px;"><a href="https://ifelseif.tistory.com/370" target="_blank" rel="noopener">참조</a></td>
 </tr>
-<tr>
-<td style="width: 86px;">11~12월</td>
-<td style="width: 171px;">poguenko 재개</td>
-<td style="width: 498px;">9월 말에 모바일 터치를 손보며 다시 움직였고, 11월 226 &middot; 12월 552커밋(12-20까지)으로 올해 가장 가파른 봉우리가 됐다. 도안 규칙은 대부분 아내가 정했다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 57px;">
+<td style="width: 86px; height: 57px;">11~12월</td>
+<td style="width: 171px; height: 57px;">poguenko 재개</td>
+<td style="width: 498px; height: 57px;">9월 말에 모바일 터치를 손보며 다시 움직였고, 11월 226 &middot; 12월 552커밋(12-20까지)으로 올해 가장 가파른 봉우리가 됐다. 도안 규칙은 대부분 아내가 정했다</td>
+<td style="width: 96px; height: 57px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-06</td>
-<td style="width: 171px;">코바늘 베타</td>
-<td style="width: 498px;">코바늘을 자유 배치 방식의 베타로 내기로 했다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">12-06</td>
+<td style="width: 171px; height: 19px;">코바늘 베타</td>
+<td style="width: 498px; height: 19px;">코바늘을 자유 배치 방식의 베타로 내기로 했다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-08</td>
-<td style="width: 171px;">MCP 먼저</td>
-<td style="width: 498px;">앱 안 AI보다 MCP를 먼저 하기로 했다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">12-08</td>
+<td style="width: 171px; height: 19px;">MCP 먼저</td>
+<td style="width: 498px; height: 19px;">앱 안 AI보다 MCP를 먼저 하기로 했다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-11</td>
-<td style="width: 171px;">코-사이 오픈</td>
-<td style="width: 498px;">가입을 받는 서비스로 열었다. 오픈 뒤 아흐레 동안 프로필 11개가 새로 생겼다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">12-11</td>
+<td style="width: 171px; height: 19px;">코-사이 오픈</td>
+<td style="width: 498px; height: 19px;">가입을 받는 서비스로 열었다. 오픈 뒤 아흐레 동안 프로필 11개가 새로 생겼다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-16</td>
-<td style="width: 171px;">our-memory 읽기 전용 토큰</td>
-<td style="width: 498px;">외부 에이전트를 붙였다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 38px;">
+<td style="width: 86px; height: 38px;">12-16</td>
+<td style="width: 171px; height: 38px;">our-memory 읽기 전용 토큰</td>
+<td style="width: 498px; height: 38px;">외부 에이전트를 붙였다</td>
+<td style="width: 96px; height: 38px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-18</td>
-<td style="width: 171px;">하네스 정리</td>
-<td style="width: 498px;">풀 하네스를 걷고 reviewer 하나만 남겼다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 19px;">
+<td style="width: 86px; height: 19px;">12-18</td>
+<td style="width: 171px; height: 19px;">하네스 정리</td>
+<td style="width: 498px; height: 19px;">풀 하네스를 걷고 reviewer 하나만 남겼다</td>
+<td style="width: 96px; height: 19px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-20</td>
-<td style="width: 171px;">연간 recap 틀</td>
-<td style="width: 498px;">retrospective에 연간 recap 층을 세웠다. 문장마다 기록을 인용하고 스크립트가 그 인용을 검사한다. 여섯 축의 판정을 확정했고 2027 가설을 직접 썼다</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 38px;">
+<td style="width: 86px; height: 38px;">12-20</td>
+<td style="width: 171px; height: 38px;">연간 recap 틀</td>
+<td style="width: 498px; height: 38px;">retrospective에 연간 recap 층을 세웠다. 문장마다 기록을 인용하고 스크립트가 그 인용을 검사한다. 여섯 축의 판정을 확정했고 2027 가설을 직접 썼다</td>
+<td style="width: 96px; height: 38px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-20</td>
-<td style="width: 171px;">our-memory 1,112건</td>
-<td style="width: 498px;">달마다 8월 213 &middot; 9월 378 &middot; 10월 236 &middot; 11월 189 &middot; 12월 96</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 38px;">
+<td style="width: 86px; height: 38px;">12-22</td>
+<td style="width: 171px; height: 38px;">볼트 2차 정리 &middot; 페이지네이션</td>
+<td style="width: 498px; height: 38px;">세 기기의 볼트 경로를 <code>~/vault</code>로 통일했고, our-memory <code>list_memories</code>에 페이지네이션이 생겼다</td>
+<td style="width: 96px; height: 38px;">&nbsp;</td>
 </tr>
-<tr>
-<td style="width: 86px;">12-22</td>
-<td style="width: 171px;">볼트 2차 정리 &middot; 페이지네이션</td>
-<td style="width: 498px;">세 기기의 볼트 경로를 <code>~/vault</code>로 통일했고, our-memory <code>list_memories</code>에 페이지네이션이 생겼다</td>
-<td style="width: 96px;">&nbsp;</td>
-</tr>
-<tr>
-<td style="width: 86px;">10월</td>
-<td style="width: 171px;">회사 &mdash; 보안 감사</td>
-<td style="width: 498px;">세 서비스의 보안을 나흘에 걸쳐 점검했다</td>
-<td style="width: 96px;"><a href="https://ifelseif.tistory.com/371" target="_blank" rel="noopener">참조</a></td>
-</tr>
-<tr>
-<td style="width: 86px;">11월</td>
-<td style="width: 171px;">회사 &mdash; Plane</td>
-<td style="width: 498px;">팀이 쓰는 Plane을 세웠다(201커밋)</td>
-<td style="width: 96px;">&nbsp;</td>
+<tr style="height: 17px;">
+<td style="width: 86px; height: 17px;">&nbsp;</td>
+<td style="width: 171px; height: 17px;">&nbsp;</td>
+<td style="width: 498px; height: 17px;">&nbsp;</td>
+<td style="width: 96px; height: 17px;">&nbsp;</td>
 </tr>
 </tbody>
 </table>
